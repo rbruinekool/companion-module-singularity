@@ -1,0 +1,26 @@
+{
+	"id": "singularity",
+	"name": "singularity",
+	"shortname": "singularity",
+	"description": "Used to control the Singularity control panel",
+	"version": "1.0.0",
+	"license": "MIT",
+	"repository": "WIP",
+	"bugs": "WIP",
+	"maintainers": [
+		{
+			"name": "Robrecht Bruinekool",
+			"email": "rbruinekool@gmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node22",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../dist/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Robrecht Bruinekool",
+	"products": ["Singularity"],
+	"keywords": []
+}
